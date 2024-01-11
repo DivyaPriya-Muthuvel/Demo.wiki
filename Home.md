@@ -1,25 +1,36 @@
-# Welcome to the Demo wiki!  
-The Kickstart Linux Repository is a project designed to simplify the process of building virtual machines for various Linux distributions. It provides pre-configured setups for Alma Linux, Amazon Linux, CentOS, Rocky Linux, and Ubuntu on different virtualization platforms.  
-  
->The Kickstart Linux Repository is a project designed to simplify the process of building virtual machines for various Linux distributions. It provides pre-configured setups for Alma Linux, Amazon Linux, CentOS, Rocky Linux, and Ubuntu on different virtualization platforms.  
+# Header1
+
 ##  
-Divya  
+Header2 with horizontal rule
 ***
-+ Kickstart Linux Repository  
-+  Kickstart Linux Repository  
-*  Supports multiple Linux distributions.  
-*  Compatible with macOS, Windows, and Linux host machines.  
-*  Easily configurable for CPU and memory adjustments.  
-*  Open-source and actively maintained.  
-  
-1. Supports multiple Linux distributions.
-1. Compatible with macOS, Windows, and Linux host machines.
-1. Easily configurable for CPU and memory adjustments.
-1. Open-source and actively maintained.  
+1. lists with numbers
+1. lists with numbers  
+* lists with symbols
+* lists with symbols
 
-* 1. * 1. * 1. 1. * Supports multiple Linux distributions.
-* 1. * 1. * 1. 1. * Compatible with macOS, Windows, and Linux host machines.
-* 1. * 1. * 1. 1. * Easily configurable for CPU and memory adjustments.
-* 1. * 1. * 1. 1. * Open-source and actively maintained.
+###
+>Header3 with blackquotes
 
+````
+# Boot AlmaLinux 8 VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant up
+
+# SSH to AlmaLinux 8 VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant ssh
+
+# Exit from AlmaLinux 8 VM.
+ $ exit
+
+# Halt Linux AlmaLinux 8 VM using Vagrant.
+ $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant halt
+````
+
+If you want to create a _**line break**_, end a line with two or more spaces, then hit Return/Enter.  
+Test line!  
+##
+Inline link  
+[GitHub](https://github.com/)
+##
+reference link
+[[my internal link|/ demo]]
 
