@@ -41,14 +41,14 @@ For further clarifications and queries reach us at, [Issues.](https://github.com
 Great, you are now ready to explore the kickstart-linux repository!  
 If you prefer to get started right away pick up the one which better fits your needs and build your VM. 
 
-alma-linux-8  
-alma-linux-9  
-amazon-linux-2  
-centos-7  
-rocky-linux-8  
-rocky-linux-9  
-ubuntu-18-04  
-ubuntu-22-04 
+Alma Linux 8  
+Alma Linux 9  
+Amazon Linux 2  
+Centos 7  
+Rocky Linux 8  
+Rocky Linux 9  
+Ubuntu 18-04  
+Ubuntu 22-04 
 
 **SloopStash**
 [Knowledge Base](https://sloopstash.zohodesk.com/portal/en/kb) | [Community](https://sloopstash.zohodesk.com/portal/en/community/recent) | [LinkedIn](https://www.linkedin.com/company/sloopstash/)
