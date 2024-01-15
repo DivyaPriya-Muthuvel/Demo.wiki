@@ -38,8 +38,8 @@ FAQ
 For further clarifications and queries reach us at, [Issues.](https://github.com/sloopstash/kickstart-linux/issues) 
 
 ## Moving Forward
-Great, you are now ready to explore the kickstart-linux repository!  
-If you prefer to get started right away pick up the one which better fits your needs and build your VM. 
+Great! You are now ready to explore the kickstart-linux repository!
+If you prefer to get started right away, pick the one that better fits your needs and build your VM.
 
 Alma Linux 8  
 Alma Linux 9  
