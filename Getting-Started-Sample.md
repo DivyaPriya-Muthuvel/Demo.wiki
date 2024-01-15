@@ -24,14 +24,16 @@ Note : If you need a reference for using Vim/Nano editor, visit this page. [How 
 
 ## Download starter-kit
 * Download Linux starter-kit from GitHub to local filesystem path,  
-Windows OS:
+Windows OS:  
 ``$ git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux``  
-Linux and Mac OS:
+Linux and Mac OS:  
 ``$ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux``
 
 * Change ownership of Linux starter-kit directory,  
-Windows and Linux OS :``sudo chown -R $USER:$USER /opt/kickstart-linux``  
-Mac OS : ``sudo chown -R $USER /opt/kickstart-linux``
+Windows and Linux OS :  
+``sudo chown -R $USER:$USER /opt/kickstart-linux``  
+Mac OS :  
+ ``sudo chown -R $USER /opt/kickstart-linux``
 
 ## Useful links with tips & tricks
 FAQ  
