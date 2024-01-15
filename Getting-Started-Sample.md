@@ -1,17 +1,21 @@
 # Prerequisites for kickstart-linux
 
-If you have a host machine that runs Linux Ubuntu or Mac operating system, then you don't need to install Git Bash. You can use the default terminal to run commands.
+Follow the guidelines to install the listed tools and prepare your environment to fully utilize the kickstart-linux repository for robust VM management—efficiently constructing, automating, and managing VMs. 
+
+* VirtualBox (Windows, Linux, and macOS)
+* Git Bash (Only for Windows OS)
+* Vagrant (Windows, Linux, and macOS)
 
 ## Install VirtualBox
 - [Linux Ubuntu](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-linux-ubuntu-18-04-desktop-machine)
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-windows-10-11-desktop-machine)
 - [Mac](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-mac-desktop-machine)
 
-## Install and configure Git Bash
-- If you have a host machine that runs Linux Ubuntu or Mac operating system, then you don't need to install Git Bash. You can use the default terminal to run commands.
+Note : If you need a reference for using Vim/Nano editor, visit this page. [How to use terminal-based text editors in Linux machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-use-terminal-based-text-editors-in-linux-machine)
 
+## Install and configure Git Bash (only for Windows OS)
 - [How to install and configure Git Bash on Windows host machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-configure-git-bash-on-windows-10-11-desktop-machine)
-- [How to load multiple Git Bash tabs using Windows Terminal app?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-load-multiple-git-bash-tabs-using-windows-terminal-app)
+
 
 ## Install Vagrant
 - Linux Ubuntu: [How to install Vagrant on Linux host machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-linux-ubuntu-18-04-desktop-machine)
@@ -19,8 +23,32 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, then 
 - Mac: [How to install Vagrant on Mac host machine?](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-mac-desktop-machine)
 
 ## Download starter-kit
-`# Download Kubernetes starter-kit from GitHub to local filesystem path.
-$ sudo git clone https://github.com/sloopstash/kickstart-kubernetes.git /opt/kickstart-kubernetes`
- 
-`# Change ownership of Kubernetes starter-kit directory.
-$ sudo chown -R $USER:$USER /opt/kickstart-kubernetes`
+* Download Linux starter-kit from GitHub to local filesystem path,  
+Windows OS:
+``$ git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux``  
+Linux and Mac OS:
+``$ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstart-linux``
+
+* Change ownership of Linux starter-kit directory,  
+Windows and Linux OS :``sudo chown -R $USER:$USER /opt/kickstart-linux``  
+Mac OS : ``sudo chown -R $USER /opt/kickstart-linux``
+
+## Useful links with tips & tricks
+FAQ  
+For further clarifications and queries reach us at, [Issues.](https://github.com/sloopstash/kickstart-linux/issues) 
+
+## Moving Forward
+Great, you are now ready to explore the kickstart-linux repository!  
+If you prefer to get started right away pick up the one which better fits your needs and build your VM. 
+
+alma-linux-8  
+alma-linux-9  
+amazon-linux-2  
+centos-7  
+rocky-linux-8  
+rocky-linux-9  
+ubuntu-18-04  
+ubuntu-22-04 
+
+**SloopStash**
+[Knowledge Base](https://sloopstash.zohodesk.com/portal/en/kb) | [Community](https://sloopstash.zohodesk.com/portal/en/community/recent) | [LinkedIn](https://www.linkedin.com/company/sloopstash/)
