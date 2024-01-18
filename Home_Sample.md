@@ -1,20 +1,27 @@
 
-## Prerequisites
-### Install VirtualBox  
+## Prerequisites   
+Use this guide to install and set up all essential tools required for creating and managing virtual machines.  
+     
+  
+### _Install VirtualBox_
+---  
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-windows-10-11-desktop-machine)  
 - [Mac](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-mac-desktop-machine)
 - [Linux Ubuntu](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-linux-ubuntu-18-04-desktop-machine)  
 
-### Install and configure Git Bash  
+### _Install and configure Git Bash_  
+---
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-configure-git-bash-on-windows-10-11-desktop-machine)  
 > Nᴏᴛᴇ:
 Iғ ʏᴏᴜ ʜᴀᴠᴇ ᴀ ʜᴏsᴛ ᴍᴀᴄʜɪɴᴇ ᴛʜᴀᴛ ʀᴜɴs Lɪɴᴜx Uʙᴜɴᴛᴜ ᴏʀ Mᴀᴄ ᴏᴘᴇʀᴀᴛɪɴɢ sʏsᴛᴇᴍ, ᴛʜᴇɴ ʏᴏᴜ ᴅᴏɴ'ᴛ ɴᴇᴇᴅ ᴛᴏ ɪɴsᴛᴀʟʟ Gɪᴛ Bᴀsʜ. Yᴏᴜ ᴄᴀɴ ᴜsᴇ ᴛʜᴇ ᴅᴇғᴀᴜʟᴛ ᴛᴇʀᴍɪɴᴀʟ ᴛᴏ ʀᴜɴ ᴄᴏᴍᴍᴀɴᴅs.
-### Install Vagrant  
+### _Install Vagrant_  
+---
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-windows-10-11-desktop-machine)  
 - [Mac](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-mac-desktop-machine)
 - [Linux Ubuntu](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-linux-ubuntu-18-04-desktop-machine)  
 
-### Download Linux starter-kit  
+### _Download Linux starter-kit_  
+---
 **Windows 10/11**  
 ```
 # Download Linux starter-kit from GitHub to local filesystem path.
@@ -45,7 +52,8 @@ $ sudo git clone https://github.com/sloopstash/kickstart-linux.git /opt/kickstar
 $ sudo chown -R $USER:$USER /opt/kickstart-linux
 
 ```   
-### Additional Resources  
+### _Additional Resources_  
+---
 Alma Linux 8  
 Alma Linux 9  
 Amazon Linux 2  
