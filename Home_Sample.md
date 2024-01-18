@@ -1,6 +1,6 @@
 
 ## Prerequisites   
-Use this guide to install and set up all essential tools required for creating and managing virtual machines.  
+Follow the instructions to install and configure the tools required for creating and maintaining virtual machines.
      
   
 ### _Install VirtualBox_
