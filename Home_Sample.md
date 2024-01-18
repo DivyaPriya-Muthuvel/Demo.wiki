@@ -1,4 +1,4 @@
-# Getting started
+
 ## Prerequisites
 ### Install VirtualBox  
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-virtualbox-on-windows-10-11-desktop-machine)  
@@ -14,7 +14,7 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, then 
 - [Mac](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-mac-desktop-machine)
 - [Linux Ubuntu](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-linux-ubuntu-18-04-desktop-machine)  
 
-### Download starter-kits from GitHub  
+### Download Linux starter-kit  
 **Windows 10/11**  
 ```
 # Download Linux starter-kit from GitHub to local filesystem path.
