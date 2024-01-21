@@ -57,3 +57,21 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, you n
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant destroy
 
 ```  
+    
+
+## Additional Resources  
+
+AlmaLinux 8  
+AlmaLinux 9  
+Amazon Linux 2  
+Centos 7  
+Rocky Linux 8  
+Rocky Linux 9  
+Ubuntu 18-04  
+Ubuntu 22-04  
+FAQ  
+Issues/Clarifications  
+  
+
+[Knowledge Base](https://sloopstash.zohodesk.com/portal/en/kb) | [LinkedIn](https://www.linkedin.com/company/sloopstash/)
+
