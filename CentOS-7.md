@@ -1,29 +1,29 @@
-Follow the instructions to build and manage Centos 7 virtual machine.
+Follow the instructions to build and manage CentOS 7 virtual machine.
 
 ## Windows 10/11  
-If you have a host machine that runs Windows 10 or Windows 11 operating system, then you need to open Git Bash terminal in administrator mode to build the Centos 7 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
+If you have a host machine that runs Windows 10 or Windows 11 operating system, then you need to open Git Bash terminal in administrator mode to build the CentOS 7 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
   
 ```  
 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot Centos 7 VM using Vagrant.
+ # Boot CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant up
 
- # SSH to Centos 7 VM using Vagrant.
+ # SSH to CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant ssh 
 
- # Provision Centos 7 VM using Vagrant.
+ # Provision CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant provision
  
- # Exit from Centos 7 VM.
+ # Exit from CentOS 7 VM.
  $ exit
 
- # Halt Centos 7 VM using Vagrant.
+ # Halt CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt  
 
- # Destroy Centos 7 VM using Vagrant.
+ # Destroy CentOS 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -31,29 +31,29 @@ If you have a host machine that runs Windows 10 or Windows 11 operating system, 
 
 ## Linux Ubuntu & Mac 
   
-If you have a host machine that runs Linux Ubuntu or Mac operating system, you need to open the terminal to build the Centos 7 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
+If you have a host machine that runs Linux Ubuntu or Mac operating system, you need to open the terminal to build the CentOS 7 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
 
 ```  
 
  # Switch to Linux starter-kit directory.
  $ cd /opt/kickstart-linux  
 
- # Boot Centos 7 VM using Vagrant.
+ # Boot CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant up
 
- # SSH to Centos 7 VM using Vagrant.
+ # SSH to CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant ssh  
 
- # Provision Centos 7 VM using Vagrant.
+ # Provision CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant provision
  
- # Exit from Centos 7 VM.
+ # Exit from CentOS 7 VM.
  $ exit
 
- # Halt Centos 7 VM using Vagrant.
+ # Halt CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt 
 
- # Destroy Centos 7 VM using Vagrant.
+ # Destroy CentOS 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -64,7 +64,7 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, you n
 AlmaLinux 8  
 AlmaLinux 9  
 Amazon Linux 2  
-Centos 7  
+CentOS 7  
 Rocky Linux 8  
 Rocky Linux 9  
 Ubuntu 18-04  
