@@ -20,10 +20,10 @@ If you have a host machine that runs Windows 10 or Windows 11 operating system, 
  # Exit from Centos 7 VM.
  $ exit
 
- # Halt Linux Centos 7 VM using Vagrant.
+ # Halt Centos 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt  
 
- # Destroy Linux Centos 7 VM using Vagrant.
+ # Destroy Centos 7 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -50,10 +50,10 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, you n
  # Exit from Centos 7 VM.
  $ exit
 
- # Halt Linux Centos 7 VM using Vagrant.
+ # Halt Centos 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant halt 
 
- # Destroy Linux Centos 7 VM using Vagrant.
+ # Destroy Centos 7 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/centos-7/virtualbox/amd64/server vagrant destroy
 
 ```  
