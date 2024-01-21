@@ -10,8 +10,7 @@ Follow the instructions to install and configure the tools required for creating
 
 ## Install and configure Git Bash
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-configure-git-bash-on-windows-10-11-desktop-machine)  
-> Nᴏᴛᴇ:
-Iғ ʏᴏᴜ ʜᴀᴠᴇ ᴀ ʜᴏsᴛ ᴍᴀᴄʜɪɴᴇ ᴛʜᴀᴛ ʀᴜɴs Lɪɴᴜx Uʙᴜɴᴛᴜ ᴏʀ Mᴀᴄ ᴏᴘᴇʀᴀᴛɪɴɢ sʏsᴛᴇᴍ, ᴛʜᴇɴ ʏᴏᴜ ᴅᴏɴ'ᴛ ɴᴇᴇᴅ ᴛᴏ ɪɴsᴛᴀʟʟ Gɪᴛ Bᴀsʜ. Yᴏᴜ ᴄᴀɴ ᴜsᴇ ᴛʜᴇ ᴅᴇғᴀᴜʟᴛ ᴛᴇʀᴍɪɴᴀʟ ᴛᴏ ʀᴜɴ ᴄᴏᴍᴍᴀɴᴅs.
+> Note: If you have a host machine that runs Linux Ubuntu or Mac operating system, then you don't need to install Git Bash. You can use the default terminal to run commands.
 ## Install Vagrant 
 
 - [Windows 10/11](https://sloopstash.zohodesk.com/portal/en/kb/articles/how-to-install-vagrant-on-windows-10-11-desktop-machine)  
