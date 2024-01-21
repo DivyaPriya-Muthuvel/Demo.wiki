@@ -1,4 +1,8 @@
-Follow the instructions to build and manage Rocky Linux 9 virtual machine.
+Follow the instructions to build and manage Rocky Linux 9 virtual machine.  
+
+## Prerequisites  
+- [Home](https://github.com/DivyaPriya-Muthuvel/Demo/wiki)
+  
 
 ## Windows 10/11  
 If you have a host machine that runs Windows 10 or Windows 11 operating system, then you need to open Git Bash terminal in administrator mode to build the Rocky Linux 9 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
@@ -67,8 +71,8 @@ Amazon Linux 2
 CentOS 7  
 Rocky Linux 8  
 Rocky Linux 9  
-Ubuntu 18-04  
-Ubuntu 22-04  
+Ubuntu 18.04  
+Ubuntu 22.04  
 FAQ  
 Issues/Clarifications  
   
