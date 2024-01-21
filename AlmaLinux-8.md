@@ -20,10 +20,10 @@ If you have a host machine that runs Windows 10 or Windows 11 operating system, 
  # Exit from AlmaLinux 8 VM.
  $ exit
 
- # Halt Linux AlmaLinux 8 VM using Vagrant.
+ # Halt AlmaLinux 8 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant halt  
 
- # Destroy Linux AlmaLinux 8 VM using Vagrant.
+ # Destroy AlmaLinux 8 VM using Vagrant.
  $ VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -50,10 +50,10 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, you n
  # Exit from AlmaLinux 8 VM.
  $ exit
 
- # Halt Linux AlmaLinux 8 VM using Vagrant.
+ # Halt AlmaLinux 8 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant halt 
 
- # Destroy Linux AlmaLinux 8 VM using Vagrant.
+ # Destroy AlmaLinux 8 VM using Vagrant.
  $ sudo VAGRANT_CWD=./vagrant/alma-linux-8/virtualbox/amd64/server vagrant destroy
 
 ```  
@@ -64,7 +64,7 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, you n
 AlmaLinux 8  
 AlmaLinux 9  
 Amazon Linux 2  
-Centos 7  
+CentOS 7  
 Rocky Linux 8  
 Rocky Linux 9  
 Ubuntu 18-04  
