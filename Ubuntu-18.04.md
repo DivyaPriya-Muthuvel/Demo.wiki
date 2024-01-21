@@ -5,7 +5,7 @@ Follow the instructions to build and manage Linux Ubuntu 18.04 virtual machine.
   
 
 ## Windows 10/11  
-If you have a host machine that runs Windows 10 or Windows 11 operating system, then you need to open Git Bash terminal in administrator mode to build the Linux Ubuntu 18.04 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
+Open Git Bash terminal in administrator mode and use the below commands to build and boot the Linux Ubuntu 18.04 virtual machine effectively.
   
 ```  
 
@@ -35,7 +35,7 @@ If you have a host machine that runs Windows 10 or Windows 11 operating system, 
 
 ## Linux Ubuntu & Mac 
   
-If you have a host machine that runs Linux Ubuntu or Mac operating system, you need to open the terminal to build the Linux Ubuntu 18.04 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
+Open the terminal and use the below commands to build and boot the Linux Ubuntu 18.04 virtual machine effectively.
 
 ```  
 
@@ -64,7 +64,6 @@ If you have a host machine that runs Linux Ubuntu or Mac operating system, you n
     
 
 ## Additional Resources  
-
 * [AlmaLinux 8](https://github.com/DivyaPriya-Muthuvel/Demo/wiki/AlmaLinux-8)  
 * [AlmaLinux 9](https://github.com/DivyaPriya-Muthuvel/Demo/wiki/AlmaLinux-9)  
 * [Amazon Linux 2](https://github.com/DivyaPriya-Muthuvel/Demo/wiki/Amazon-Linux-2)  
