@@ -52,8 +52,8 @@ $ sudo chown -R $USER:$USER /opt/kickstart-linux
 ```   
 ## Additional Resources  
 
-Alma Linux 8  
-Alma Linux 9  
+AlmaLinux 8  
+AlmaLinux 9  
 Amazon Linux 2  
 Centos 7  
 Rocky Linux 8  
