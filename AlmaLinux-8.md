@@ -1,7 +1,7 @@
 Follow the instructions to build and manage AlmaLinux 8 virtual machine.
 
 ## Prerequisites  
-- [[Home|Demo.wiki.git]] 
+- [[Home|Demo/Home]] 
 
 ## Windows 10/11  
 If you have a host machine that runs Windows 10 or Windows 11 operating system, then you need to open Git Bash terminal in administrator mode to build the AlmaLinux 8 virtual machine.  Please use the below commands to build and boot the virtual machine effectively.
