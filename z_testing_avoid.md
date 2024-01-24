@@ -2,6 +2,10 @@ https://docs.github.com/en/get-started/writing-on-github/working-with-advanced-f
 
 https://github.com/orgs/community/discussions/31570
 
+https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file
+
+$\color{green}{test}$
+
 # Header1
 
 ##  
