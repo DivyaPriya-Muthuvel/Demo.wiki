@@ -6,6 +6,9 @@ https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-
 
 $\color{green}{test}$
 
+[[Alma Linux 9|Alma Linux 9]]  
+[Alma Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-9)
+
 # Header1
 
 ##  
