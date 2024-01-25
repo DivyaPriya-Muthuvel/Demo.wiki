@@ -2,8 +2,9 @@
 ### [[Alma Linux 9|Alma Linux 9]]  
 [[Alma Linux 9|Alma Linux 9]]  
 
+:link: **Alma Linux 8**
 
-* [Alma Linux 8](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8)  
+* [ Alma Linux 8 ](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-8)  
   * [Rocky Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Rocky-Linux-9)        
 * [Alma Linux 9](https://github.com/sloopstash/kickstart-linux/wiki/Alma-Linux-9)  
 * [Amazon Linux 2](https://github.com/sloopstash/kickstart-linux/wiki/Amazon-Linux-2)  
