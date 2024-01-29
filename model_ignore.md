@@ -1,4 +1,9 @@
 
+https://github.com/Netflix/Hystrix/wiki/FAQ%20:%20General
+https://github.com/google/guava/wiki/FunctionalExplained#predicates
+https://github.com/snowplow/snowplow/wiki/1-General-parameters-for-the-Javascript-tracker-v1#212-setting-a-collector-endpoint-eg-for-the-clojure-collector-using-setcollector-url
+https://github.com/guard/guard/wiki/Analysis-of-inotify-events-for-different-editors#rubymine-v324--v40eap-lucid-64
+
 ### [[Alma Linux 9|Alma Linux 9]]  
 [[Alma Linux 9|Alma Linux 9]]  
 
