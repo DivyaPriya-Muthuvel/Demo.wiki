@@ -4,6 +4,8 @@ https://github.com/orgs/community/discussions/31570
 
 https://stackoverflow.com/questions/11509830/how-to-add-color-to-githubs-readme-md-file
 
+https://gist.github.com/MichaelPolla/a65ac84286ab523603e64549f9850223
+
 $\color{green}{test}$
 
 [[Alma Linux 9|Alma Linux 9]]  
